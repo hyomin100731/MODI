@@ -14,8 +14,7 @@ MODI는 혼자 공부하는 사용자도 동물 캐릭터들과 함께 공부하
 - 공부 시간 기록 및 관리
 
 ## 개발 환경
-- Language: Java
-- GUI: Java Swing
-- Database: MySQL
+- Language: C#
+- GUI: HTML,CSS
 
 **CPU 11기 팀 프로젝트**
